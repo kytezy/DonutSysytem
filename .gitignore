@@ -1,4 +1,5 @@
 *.log
+*.iml
 .DS_Store
 .env
 .env.backup
@@ -7,6 +8,7 @@
 .phpunit.result.cache
 /.fleet
 /.idea
+**/.idea
 /.nova
 /.phpunit.cache
 /.vscode
@@ -16,6 +18,9 @@
 /public/build
 /public/hot
 /public/storage
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
 /storage/*.key
 /storage/pail
 /vendor

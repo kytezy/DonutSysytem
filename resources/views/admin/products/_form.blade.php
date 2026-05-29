@@ -6,14 +6,15 @@
     <div class="col-md-6">
         <label class="form-label">Category</label>
         <select name="category_id" class="form-select" required>
-            @foreach($categories as $category)
+            @foreach ($categories as $category)
                 <option value="{{ $category->id }}" @selected(old('category_id', $product->category_id ?? '') == $category->id)>{{ $category->name }}</option>
             @endforeach
         </select>
     </div>
     <div class="col-md-6">
         <label class="form-label">Price</label>
-        <input type="number" step="0.01" name="price" class="form-control" value="{{ old('price', $product->price ?? '') }}" required>
+        <input type="number" step="0.01" name="price" class="form-control"
+            value="{{ old('price', $product->price ?? '') }}" required>
     </div>
     <div class="col-md-6">
         <label class="form-label">Image URL</label>
@@ -24,7 +25,8 @@
         <textarea name="description" rows="4" class="form-control">{{ old('description', $product->description ?? '') }}</textarea>
     </div>
     <div class="col-12 form-check ms-1">
-        <input type="checkbox" name="is_featured" value="1" class="form-check-input" id="is_featured" @checked(old('is_featured', $product->is_featured ?? false))>
+        <input type="checkbox" name="is_featured" value="1" class="form-check-input" id="is_featured"
+            @checked(old('is_featured', $product->is_featured ?? false))>
         <label for="is_featured" class="form-check-label">Featured product</label>
     </div>
 </div>

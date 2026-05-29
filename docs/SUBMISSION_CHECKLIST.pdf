@@ -1,0 +1,201 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 5 0 R 7 0 R 9 0 R ] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 1699 >>
+stream
+BT
+/F1 10 Tf
+54 742 Td
+14 TL
+(SUBMISSION CHECKLIST) Tj
+T* () Tj
+T* () Tj
+T* (Verify before your presentation day.) Tj
+T* () Tj
+T* () Tj
+T* (DELIVERABLE 1 - SRS) Tj
+T* () Tj
+T* () Tj
+T* (- [ ] Complete SRS document with all 7 sections filled in:) Tj
+T* (  - [ ] Section 1: Introduction) Tj
+T* (  - [ ] Section 2: Overall Description) Tj
+T* (  - [ ] Section 3: Functional Requirements) Tj
+T* (  - [ ] Section 4: Non-Functional Requirements) Tj
+T* (  - [ ] Section 5: External Interface Requirements) Tj
+T* (  - [ ] Section 6: System Models and Diagrams) Tj
+T* (  - [ ] Section 7: Appendix) Tj
+T* (- [ ] System diagrams attached:) Tj
+T* (  - [ ] Use Case Diagram) Tj
+T* (  - [ ] ERD) Tj
+T* (  - [ ] Architecture Diagram) Tj
+T* (- [ ] PDF or DOCX format submitted to the instructor) Tj
+T* () Tj
+T* (Submission file:) Tj
+T* () Tj
+T* (Add SRS file name or link here.) Tj
+T* () Tj
+T* () Tj
+T* (DELIVERABLE 2 - USER STORIES) Tj
+T* () Tj
+T* () Tj
+T* (- [ ] User Stories document with all epics and stories) Tj
+T* (- [ ] At least 15-20+ user stories) Tj
+T* (- [ ] Each story follows the format: As a [user], I want [goal] so that [reason]) Tj
+T* (- [ ] Acceptance Criteria included for each story using Given / When / Then format) Tj
+T* (- [ ] MoSCoW priority assigned to each story) Tj
+T* (- [ ] Story points assigned to each story) Tj
+T* (- [ ] Stories grouped into epics) Tj
+T* (- [ ] Product Backlog Summary table included with:) Tj
+T* (  - [ ] Story ID) Tj
+T* (  - [ ] Epic) Tj
+T* (  - [ ] Priority) Tj
+T* (  - [ ] Points) Tj
+T* (  - [ ] Status) Tj
+T* (- [ ] PDF or DOCX format submitted to the instructor) Tj
+T* () Tj
+T* (Submission file:) Tj
+T* () Tj
+T* (Add User Stories file name or link here.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 1771 >>
+stream
+BT
+/F1 10 Tf
+54 742 Td
+14 TL
+() Tj
+T* () Tj
+T* (DELIVERABLE 3 - FLUTTER + LARAVEL APP) Tj
+T* () Tj
+T* () Tj
+T* (- [ ] Flutter project folder included with complete source code) Tj
+T* (  - Project folder: `donut_flutter`) Tj
+T* (- [ ] Laravel project folder included with complete source code) Tj
+T* (  - Project folder: repository root) Tj
+T* (- [ ] `.env.example` included) Tj
+T* (  - File: `.env.example`) Tj
+T* (- [ ] Database SQL export file included with structure and sample data) Tj
+T* (  - Required format: `.sql`) Tj
+T* (- [ ] Project documentation included) Tj
+T* (  - File: `PROJECT_DOCUMENTATION.md`) Tj
+T* (- [ ] System overview included in documentation) Tj
+T* (- [ ] API list included in documentation) Tj
+T* (- [ ] ERD included) Tj
+T* (  - File: `docs/ERD.md`) Tj
+T* (- [ ] Member contributions included in documentation) Tj
+T* (- [ ] `README.txt` included with setup instructions for both frontend and backend) Tj
+T* () Tj
+T* () Tj
+T* (CURRENT PROJECT EVIDENCE) Tj
+T* () Tj
+T* () Tj
+T* (These items already exist in this project and can be used during checking:) Tj
+T* () Tj
+T* (- Laravel API routes: `routes/api.php`) Tj
+T* (- API authentication: Laravel Sanctum) Tj
+T* (- API CRUD endpoints: `/api/products` and `/api/orders`) Tj
+T* (- Flutter client folder: `donut_flutter`) Tj
+T* (- Flutter screens:) Tj
+T* (  - Login) Tj
+T* (  - Dashboard) Tj
+T* (  - Product List) Tj
+T* (  - Create/Edit Product Form) Tj
+T* (  - Settings/Profile) Tj
+T* (- Flutter state management: Provider) Tj
+T* (- ERD file: `docs/ERD.md`) Tj
+T* (- Project documentation file: `PROJECT_DOCUMENTATION.md`) Tj
+T* (- Laravel environment example: `.env.example`) Tj
+T* () Tj
+T* () Tj
+T* (FINAL PRE-PRESENTATION CHECK) Tj
+T* () Tj
+T* () Tj
+T* (- [ ] Run Laravel tests:) Tj
+T* () Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 1152 >>
+stream
+BT
+/F1 10 Tf
+54 742 Td
+14 TL
+(php artisan test) Tj
+T* () Tj
+T* (- [ ] Confirm Laravel API routes:) Tj
+T* () Tj
+T* (php artisan route:list --path=api) Tj
+T* () Tj
+T* (- [ ] Run Laravel backend:) Tj
+T* () Tj
+T* (php artisan serve) Tj
+T* () Tj
+T* (- [ ] Run Flutter frontend:) Tj
+T* () Tj
+T* (cd donut_flutter) Tj
+T* (flutter pub get) Tj
+T* (flutter run --dart-define=API_BASE_URL=http://127.0.0.1:8000/api) Tj
+T* () Tj
+T* (- [ ] Test login using seeded admin account:) Tj
+T* () Tj
+T* (Email: admin@example.com) Tj
+T* (Password: password) Tj
+T* () Tj
+T* (- [ ] Demonstrate product create, read, update, and delete through the Flutter app) Tj
+T* (- [ ] Demonstrate API endpoints through Flutter or Postman) Tj
+T* (- [ ] Show database tables and relationships) Tj
+T* (- [ ] Make sure all group members can explain their assigned parts) Tj
+T* () Tj
+T* () Tj
+T* (REMAINING FILES TO PREPARE) Tj
+T* () Tj
+T* () Tj
+T* (- [ ] SRS PDF or DOCX) Tj
+T* (- [ ] User Stories PDF or DOCX) Tj
+T* (- [ ] Database SQL export file) Tj
+T* (- [ ] README.txt) Tj
+T* (- [ ] Final screenshots, if required by instructor) Tj
+T* (- [ ] Repository link added to documentation) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000135 00000 n 
+0000000205 00000 n 
+0000001956 00000 n 
+0000002082 00000 n 
+0000003905 00000 n 
+0000004031 00000 n 
+0000005235 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+5361
+%%EOF

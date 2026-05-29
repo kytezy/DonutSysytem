@@ -13,7 +13,9 @@ The concept is an online donut shop. Its purpose is to demonstrate web developme
 - HTML5
 - CSS / Bootstrap 5
 - JavaScript via Bootstrap bundle
-- SQLite or MySQL
+- MySQL
+- Laravel Sanctum API authentication
+- Flutter with Provider state management
 - Git / Bitbucket
 
 ## Developed Pages and Features
@@ -27,6 +29,10 @@ The concept is an online donut shop. Its purpose is to demonstrate web developme
 - Account page with recent orders
 - Admin product CRUD
 - Admin order status management
+- REST API authentication: `POST /api/login`, `POST /api/register`, `POST /api/logout`, `GET /api/profile`
+- REST API CRUD: `/api/products` and `/api/orders`
+- Flutter mobile client in `donut_flutter` with Login, Dashboard, Product List, Create/Edit Product Form, and Settings/Profile screens
+- Logical and physical ERD in `docs/ERD.md`
 
 ## Repository Link
 Add your Bitbucket repository link here before submission.
@@ -42,10 +48,12 @@ Add screenshots here before final submission:
 
 ## Setup Instructions
 1. Run `composer install`
-2. Update `.env`
+2. Update `.env` with your MySQL database credentials
 3. Run `php artisan key:generate`
 4. Run `php artisan migrate:fresh --seed`
 5. Run `php artisan serve`
+6. From `donut_flutter`, run `flutter pub get`
+7. Run the Flutter app with `flutter run --dart-define=API_BASE_URL=http://10.0.2.2:8000/api` for Android emulator or `http://127.0.0.1:8000/api` for desktop
 
 ## Notes for Rubric Alignment
 This system was prepared to align with the PDF rubric by focusing on:

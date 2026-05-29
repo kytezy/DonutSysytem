@@ -1,59 +1,228 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Donut Delight Ordering System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Donut Delight Ordering System is a Laravel-based donut shop application with a Blade web interface, REST API, admin product/order management, and a Flutter client in `donut_flutter`.
 
-## About Laravel
+## Tech Stack
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+- PHP 8.2+
+- Laravel 12
+- Laravel Sanctum
+- MySQL or MariaDB
+- Composer
+- Node.js and npm
+- Vite
+- Flutter SDK 3.4+
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Before Uploading to GitHub
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Do not upload generated dependencies or private environment files. This project already ignores common files such as `.env`, `vendor`, `node_modules`, Laravel build output, and Flutter build output.
 
-## Learning Laravel
+Use these steps from the project root:
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+```bash
+git status
+git add .
+git commit -m "Initial Donut Delight ordering system"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git push -u origin main
+```
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Replace `YOUR_USERNAME` and `YOUR_REPOSITORY` with your GitHub account and repository name.
 
-## Laravel Sponsors
+If you already added a remote before, update it instead:
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+```bash
+git remote set-url origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git push -u origin main
+```
 
-### Premium Partners
+## Installation After Cloning
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+### 1. Clone the Repository
 
-## Contributing
+```bash
+git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+cd YOUR_REPOSITORY
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 2. Install Laravel Dependencies
 
-## Code of Conduct
+```bash
+composer install
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### 3. Create the Environment File
 
-## Security Vulnerabilities
+On Windows PowerShell:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+```powershell
+Copy-Item .env.example .env
+```
 
-## License
+On macOS/Linux:
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+```bash
+cp .env.example .env
+```
+
+### 4. Configure the Database
+
+Create a MySQL database named:
+
+```text
+donut_system
+```
+
+Then update these values in `.env` if your local database settings are different:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=donut_system
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+### 5. Generate the Laravel App Key
+
+```bash
+php artisan key:generate
+```
+
+### 6. Run Migrations and Seeders
+
+```bash
+php artisan migrate:fresh --seed
+```
+
+This creates the tables and sample data, including these login accounts:
+
+```text
+Admin:
+Email: admin@example.com
+Password: password
+
+Customer:
+Email: test@example.com
+Password: password
+```
+
+### 7. Install Frontend Dependencies
+
+```bash
+npm install
+```
+
+For development:
+
+```bash
+npm run dev
+```
+
+For production build:
+
+```bash
+npm run build
+```
+
+### 8. Start the Laravel Server
+
+Open another terminal and run:
+
+```bash
+php artisan serve
+```
+
+The Laravel app will run at:
+
+```text
+http://127.0.0.1:8000
+```
+
+The API base URL is:
+
+```text
+http://127.0.0.1:8000/api
+```
+
+## Flutter Client Setup
+
+The Flutter app is inside the `donut_flutter` folder.
+
+### 1. Install Flutter Dependencies
+
+```bash
+cd donut_flutter
+flutter pub get
+```
+
+### 2. Run on Desktop
+
+```bash
+flutter run --dart-define=API_BASE_URL=http://127.0.0.1:8000/api
+```
+
+### 3. Run on Android Emulator
+
+Use `10.0.2.2` so the emulator can reach the Laravel server running on your computer:
+
+```bash
+flutter run --dart-define=API_BASE_URL=http://10.0.2.2:8000/api
+```
+
+### 4. Run on a Physical Phone
+
+Start Laravel so other devices on your Wi-Fi can access it:
+
+```bash
+php artisan serve --host=0.0.0.0 --port=8000
+```
+
+Then run Flutter using your computer's local network IP address:
+
+```bash
+flutter run --dart-define=API_BASE_URL=http://YOUR_COMPUTER_IP:8000/api
+```
+
+Example:
+
+```bash
+flutter run --dart-define=API_BASE_URL=http://192.168.1.10:8000/api
+```
+
+## Useful Commands
+
+Run Laravel tests:
+
+```bash
+php artisan test
+```
+
+Run Flutter tests:
+
+```bash
+cd donut_flutter
+flutter test
+```
+
+Clear Laravel cached configuration:
+
+```bash
+php artisan config:clear
+php artisan cache:clear
+```
+
+Reset and reseed the database:
+
+```bash
+php artisan migrate:fresh --seed
+```
+
+## Troubleshooting
+
+- If the app cannot connect to MySQL, confirm that MySQL is running and that `.env` contains the correct database name, username, and password.
+- If Flutter cannot connect to the API on Android emulator, use `http://10.0.2.2:8000/api` instead of `http://127.0.0.1:8000/api`.
+- If Flutter cannot connect from a physical phone, use `php artisan serve --host=0.0.0.0 --port=8000`, use your computer's Wi-Fi IP address, and allow the connection through your firewall.
+- If environment changes are not applied, run `php artisan config:clear`.
